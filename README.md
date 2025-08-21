@@ -30,9 +30,3 @@ target/
 ├──extent-reports
 pom.xml
 testng.xml
-
-**How It Works**
-Page Object Model (POM): Each page of the application has its own class containing WebElements and actions.
-BDD with Cucumber: Test scenarios are written in Gherkin and mapped to Java code via step definitions.
-Test Execution: TestNG executes tests,and captures screenshots on failure.
-Reports: ExtentReports generates HTML reports with detailed results, including logs and screenshots.
